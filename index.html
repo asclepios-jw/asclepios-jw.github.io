@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>asclepios-jw가 만든 것들</title>
+<meta name="description" content="궁금한 것을 직접 만들고, 재고, 들어 볼 수 있게 한 웹페이지 50개입니다. 누르면 바로 열립니다.">
+<meta property="og:title" content="asclepios-jw가 만든 것들"><meta property="og:description" content="궁금한 것을 직접 만들고, 재고, 들어 볼 수 있게 한 웹페이지 50개입니다. 누르면 바로 열립니다."><meta property="og:image" content="https://asclepios-jw.github.io/shots/neural-trials-map.webp"><meta property="og:url" content="https://asclepios-jw.github.io/"><link rel="canonical" href="https://asclepios-jw.github.io/">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+@font-face{font-family:Body;src:url(fonts/Body-Regular.woff2);font-weight:400;font-display:swap}
+@font-face{font-family:Body;src:url(fonts/Body-Medium.woff2);font-weight:500;font-display:swap}
+@font-face{font-family:Body;src:url(fonts/Body-Bold.woff2);font-weight:700;font-display:swap}
+/* 작품의 첫 화면들이 색을 낸다. 바탕은 희게 비워 둔다 */
+:root{color-scheme:light}*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:#fff;color:#14161c;font:400 16px/1.55 Body,system-ui,sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:anywhere}
+header,main,footer{padding-inline:clamp(16px,3vw,48px)}header{padding-top:clamp(20px,3vw,44px);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:10px 48px}h1{font:700 clamp(32px,5vw,64px)/1.05 Body,system-ui,sans-serif;letter-spacing:-.04em;margin:0}header p{margin:0;max-width:30em;font-size:17px}
+#tabs{display:flex;flex-wrap:wrap;gap:8px;padding:20px clamp(16px,3vw,48px) 18px}button{font:500 16px/1.3 Body,system-ui,sans-serif;min-height:44px;padding:8px 16px;border:2px solid #14161c;border-radius:999px;background:#fff;color:inherit;cursor:pointer}button[aria-pressed=true]{background:#14161c;color:#fff}:focus-visible{outline:3px solid #0a58d6;outline-offset:3px}
+#list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:28px 20px}#list a{display:block;color:inherit;text-decoration:none}#list img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:left top;border-radius:6px;background:#e6e7ea;transition:transform .18s}#list a:hover img{transform:translateY(-4px)}#list h2{font:700 19px/1.3 Body,system-ui,sans-serif;margin:11px 0 3px}#list a:hover h2{text-decoration:underline;text-underline-offset:4px}#list p{margin:0;color:#4a4e59}
+@media(min-width:900px){#list:not(.cut) li:first-child{grid-column:span 2;grid-row:span 2}#list:not(.cut) li:first-child img{aspect-ratio:1.3}#list:not(.cut) li:first-child h2{font-size:30px}#list:not(.cut) li:first-child p{font-size:18px}}
+footer{margin-top:52px;padding-block:32px 44px;background:#14161c;color:#fff}footer h2{font:700 22px/1.3 Body,system-ui,sans-serif;margin:0 0 12px}footer ul{list-style:none;margin:0 0 18px;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,400px),1fr));gap:4px 32px}footer li{display:grid;gap:0 12px;padding:7px 0}footer li a{font-weight:500}footer a{color:#fff;text-underline-offset:4px}footer span{color:#c9ccd6}
+@media(prefers-reduced-motion:reduce){#list img{transition:none}}
+</style>
+</head>
+<body>
+<header><h1>asclepios-jw가 만든 것들</h1><p>궁금한 것을 직접 만들고, 재고, 들어 볼 수 있게 한 웹페이지 50개입니다. 누르면 바로 열립니다.</p></header>
+<div id="tabs" role="group" aria-label="종류"><button type="button" data-k="" aria-pressed="true">모두 50</button><button type="button" data-k="play" aria-pressed="false">놀이와 퍼즐 6</button><button type="button" data-k="life" aria-pressed="false">생활 도구 9</button><button type="button" data-k="see" aria-pressed="false">보고 듣기 12</button><button type="button" data-k="body" aria-pressed="false">몸과 의료 10</button><button type="button" data-k="brain" aria-pressed="false">뇌와 신경 8</button><button type="button" data-k="ai" aria-pressed="false">AI 들여다보기 5</button></div>
+<main><ul id="list">
+<li data-k="brain"><a href="https://asclepios-jw.github.io/neural-trials-map/"><img src="shots/neural-trials-map.webp" alt="" width="600" height="400"><h2>신경 인터페이스 임상시험 지도</h2><p>뇌와 신경에 연결하는 기기의 임상시험 341건을 세계 지도에서 보기</p></a></li>
+<li data-k="play"><a href="https://asclepios-jw.github.io/knot-or-not/"><img src="shots/knot-or-not.webp" alt="" width="600" height="400"><h2>당기면 풀릴까</h2><p>엉킨 고리 모양 끈이 풀리는지 묶였는지 맞히는 퍼즐</p></a></li>
+<li data-k="see"><a href="https://asclepios-jw.github.io/horn-to-mic/"><img src="shots/horn-to-mic.webp" alt="" width="600" height="400"><h2>나팔에서 마이크로</h2><p>1919년 나팔 녹음과 1926년 마이크 녹음을 같은 대목에서 번갈아 듣기</p></a></li>
+<li data-k="play"><a href="https://asclepios-jw.github.io/fold-and-snip/"><img src="shots/fold-and-snip.webp" alt="" width="600" height="400"><h2>접어서 싹둑</h2><p>색종이를 접고 오린 뒤 펼친 모양을 맞히는 퍼즐</p></a></li>
+<li data-k="brain"><a href="https://asclepios-jw.github.io/silent-muscles/"><img src="shots/silent-muscles.webp" alt="" width="600" height="400"><h2>소리를 끄면 근육도 달라질까</h2><p>소리 없이 입만 움직일 때 얼굴과 목의 근육 신호가 얼마나 줄고, AI가 얼마나 못 알아듣는지 보기</p></a></li>
+<li data-k="body"><a href="https://asclepios-jw.github.io/heart-four-spots/"><img src="shots/heart-four-spots.webp" alt="" width="600" height="400"><h2>청진기를 한 곳에만 댄다면</h2><p>청진기를 한 자리에만 대면 심잡음을 얼마나 놓치는지 보기</p></a></li>
+<li data-k="brain"><a href="https://asclepios-jw.github.io/decoder-drift/"><img src="shots/decoder-drift.webp" alt="" width="600" height="400"><h2>어제 배운 해독기, 오늘의 뇌</h2><p>어제 배운 뇌 신호 해독기가 오늘 왜 어긋나고 무엇으로 돌아오는지 보기</p></a></li>
+<li data-k="play"><a href="https://asclepios-jw.github.io/fair-ladder/"><img src="shots/fair-ladder.webp" alt="" width="600" height="400" loading=lazy><h2>사다리는 공평한가</h2><p>사다리타기에 가로줄을 몇 개 그어야 공평한지 셈하고 바로 쓰기</p></a></li>
+<li data-k="life"><a href="https://asclepios-jw.github.io/calendar-1897-2027/"><img src="shots/calendar-1897-2027.webp" alt="" width="600" height="400" loading=lazy><h2>1896년에 그린 2027년 달력</h2><p>1897년 달력 그림에 2027년 한국 날짜를 얹어 인쇄하기</p></a></li>
+<li data-k="body"><a href="https://asclepios-jw.github.io/five-sleep-experts/"><img src="shots/five-sleep-experts.webp" alt="" width="600" height="400" loading=lazy><h2>전문가 다섯 명이 갈린 30초</h2><p>같은 밤을 전문가 다섯 명이 다르게 판독한 곳에서 AI도 망설이는지 보기</p></a></li>
+<li data-k="brain"><a href="https://asclepios-jw.github.io/brain-handwriting/"><img src="shots/brain-handwriting.webp" alt="" width="600" height="400" loading=lazy><h2>뇌 신호가 쓰는 글씨</h2><p>글씨를 쓰려는 뇌 신호에서 펜의 움직임을 되살려 보기</p></a></li>
+<li data-k="see"><a href="https://asclepios-jw.github.io/speech-inside-mouth/"><img src="shots/speech-inside-mouth.webp" alt="" width="600" height="400" loading=lazy><h2>입속에서 만들어지는 말</h2><p>말하는 입속 MRI의 윤곽선만 보고 어느 자음인지 맞혀 보기</p></a></li>
+<li data-k="brain"><a href="https://asclepios-jw.github.io/voice-from-electrodes/"><img src="shots/voice-from-electrodes.webp" alt="" width="600" height="400" loading=lazy><h2>머릿속 전극에서 꺼낸 목소리</h2><p>뇌 속 전극의 신호로 되살린 말소리를 듣고, 높은 상관이 무엇을 뜻하는지 보기</p></a></li>
+<li data-k="brain"><a href="https://asclepios-jw.github.io/wrist-draws-hand/"><img src="shots/wrist-draws-hand.webp" alt="" width="600" height="400" loading=lazy><h2>손목이 그리는 손</h2><p>손목 근전도만으로 그린 손이 전극 고장에 얼마나 무너지는지 보기</p></a></li>
+<li data-k="see"><a href="https://asclepios-jw.github.io/korean-22-channels/"><img src="shots/korean-22-channels.webp" alt="" width="600" height="400" loading=lazy><h2>스물두 줄로 듣는 한국어</h2><p>인공와우를 흉내 낸 채널 소리로 한국어를 들어 보고, 무엇부터 헷갈리는지 보기</p></a></li>
+<li data-k="see"><a href="https://asclepios-jw.github.io/my-seat-view/"><img src="shots/my-seat-view.webp" alt="" width="600" height="400" loading=lazy><h2>내 자리의 무대</h2><p>좌석을 누르면 그 자리에서 본 뮤지컬·발레·연극 무대를 3D로 보기</p></a></li>
+<li data-k="ai"><a href="https://asclepios-jw.github.io/other-hospital/"><img src="shots/other-hospital.webp" alt="" width="600" height="400" loading=lazy><h2>병원이 바뀌면 AI의 눈도 바뀐다</h2><p>조직 사진 AI가 처음 보는 병원에서 틀리는 까닭이 색감인지 가려 보기</p></a></li>
+<li data-k="ai"><a href="https://asclepios-jw.github.io/one-click/"><img src="shots/one-click.webp" alt="" width="600" height="400" loading=lazy><h2>한 번의 클릭, 다른 경계</h2><p>용종의 어디를 누르느냐에 따라 SAM 2.1이 그리는 경계가 얼마나 달라지는지 보기</p></a></li>
+<li data-k="body"><a href="https://asclepios-jw.github.io/day-of-many/"><img src="shots/day-of-many.webp" alt="" width="600" height="400" loading=lazy><h2>만 명의 하루</h2><p>미국 건강영양조사의 활동 기록으로 나이대별 하루 리듬을 겹쳐 보기</p></a></li>
+<li data-k="body"><a href="https://asclepios-jw.github.io/news-reports/"><img src="shots/news-reports.webp" alt="" width="600" height="400" loading=lazy><h2>뉴스가 늘린 부작용 신고</h2><p>약의 부작용이 뉴스에 나온 뒤 신고와 위험 신호 값이 어떻게 달라지는지 보기</p></a></li>
+<li data-k="ai"><a href="https://asclepios-jw.github.io/erased-chart/"><img src="shots/erased-chart.webp" alt="" width="600" height="400" loading=lazy><h2>결괏값을 지운 차트</h2><p>중환자실 기록에서 수치를 지우고 검사 시점만 남겨도 모델이 위험을 어림하는지 보기</p></a></li>
+<li data-k="body"><a href="https://asclepios-jw.github.io/swapped-leads/"><img src="shots/swapped-leads.webp" alt="" width="600" height="400" loading=lazy><h2>전극을 바꿔 붙이면</h2><p>심전도 전극을 잘못 붙이면 파형과 AI 판독이 어떻게 달라지는지 보기</p></a></li>
+<li data-k="body"><a href="https://asclepios-jw.github.io/filter-st/"><img src="shots/filter-st.webp" alt="" width="600" height="400" loading=lazy><h2>필터가 만든 ST 변화</h2><p>심전도 고역 필터 설정만으로 ST 구간이 얼마나 움직이는지 보기</p></a></li>
+<li data-k="body"><a href="https://asclepios-jw.github.io/tiny-heartbeat/"><img src="shots/tiny-heartbeat.webp" alt="" width="600" height="400" loading=lazy><h2>2KB 심박 검출기</h2><p>아두이노 우노의 2KB 메모리로 심전도에서 박동을 찾는 정수 코드와 체험 페이지</p></a></li>
+<li data-k="body"><a href="https://asclepios-jw.github.io/less-mri/"><img src="shots/less-mri.webp" alt="" width="600" height="400" loading=lazy><h2>MRI를 덜 찍으면</h2><p>MRI 원시 신호를 지워 보며 뇌 영상이 어떻게 바뀌는지 보기</p></a></li>
+<li data-k="see"><a href="https://asclepios-jw.github.io/hundred-year-fingers/"><img src="shots/hundred-year-fingers.webp" alt="" width="600" height="400" loading=lazy><h2>백 년 전 손가락</h2><p>작곡가들이 1900년대 초에 직접 친 자동 피아노 롤을 되살려 듣기</p></a></li>
+<li data-k="see"><a href="https://asclepios-jw.github.io/earth-sound/"><img src="shots/earth-sound.webp" alt="" width="600" height="400" loading=lazy><h2>땅이 낸 소리</h2><p>지진계 기록을 빠르게 돌려 지진의 떨림을 귀로 듣기</p></a></li>
+<li data-k="see"><a href="https://asclepios-jw.github.io/three-plates-color/"><img src="shots/three-plates-color.webp" alt="" width="600" height="400" loading=lazy><h2>흑백 세 장에 숨은 색</h2><p>1900년대 초 흑백 유리 원판 세 칸을 맞춰 백여 년 전의 색을 되살리는</p></a></li>
+<li data-k="play"><a href="https://asclepios-jw.github.io/alley-one-stroke/"><img src="shots/alley-one-stroke.webp" alt="" width="600" height="400" loading=lazy><h2>우리 동네 한붓그리기</h2><p>실제 동네 골목을 모두 지나 돌아오는 가장 짧은 길을 찾는 퍼즐</p></a></li>
+<li data-k="life"><a href="https://asclepios-jw.github.io/all-hot/"><img src="shots/all-hot.webp" alt="" width="600" height="400" loading=lazy><h2>다 같이 뜨겁게</h2><p>여러 요리를 한꺼번에 따뜻하게 내려면 언제 무엇을 시작할지 거꾸로 짜 주는</p></a></li>
+<li data-k="life"><a href="https://asclepios-jw.github.io/one-nail/"><img src="shots/one-nail.webp" alt="" width="600" height="400" loading=lazy><h2>못은 한 번만</h2><p>액자를 끌어다 놓으면 못 박을 자리를 cm로 알려 주고 실물 크기 종이 본을 만드는</p></a></li>
+<li data-k="life"><a href="https://asclepios-jw.github.io/fair-pizza/"><img src="shots/fair-pizza.webp" alt="" width="600" height="400" loading=lazy><h2>공평한 피자 칼질</h2><p>넓이와 토핑이 모두 비슷하게 나뉘는 피자 칼질 선을 그려 주는</p></a></li>
+<li data-k="life"><a href="https://asclepios-jw.github.io/sofa-fit/"><img src="shots/sofa-fit.webp" alt="" width="600" height="400" loading=lazy><h2>소파야, 들어가니</h2><p>가구가 엘리베이터, 현관, 복도를 지나 방까지 들어가는지 돌려 보며 알려 주는</p></a></li>
+<li data-k="life"><a href="https://asclepios-jw.github.io/room-sunlight/"><img src="shots/room-sunlight.webp" alt="" width="600" height="400" loading=lazy><h2>우리 방 햇빛 시간표</h2><p>창문 방향과 앞 건물을 넣으면 방에 해가 드는 시간과 범위를 보기</p></a></li>
+<li data-k="body"><a href="https://asclepios-jw.github.io/crumpled-ecg/"><img src="shots/crumpled-ecg.webp" alt="" width="600" height="400" loading=lazy><h2>구겨진 심전도 되살리기</h2><p>구겨진 종이 심전도 사진에서 파형을 되살리고 측정값의 오차를 잰 실험</p></a></li>
+<li data-k="brain"><a href="https://asclepios-jw.github.io/which-story/"><img src="shots/which-story.webp" alt="" width="600" height="400" loading=lazy><h2>어느 쪽 이야기를 듣고 있나요</h2><p>두 이야기가 동시에 들릴 때의 뇌파로 어느 쪽을 듣는지 해독한 실험</p></a></li>
+<li data-k="see"><a href="https://asclepios-jw.github.io/two-letter-shadow/"><img src="shots/two-letter-shadow.webp" alt="" width="600" height="400" loading=lazy><h2>그림자 두 글자</h2><p>앞에서 비추면 한 글자, 옆에서 비추면 다른 글자의 그림자가 생기는 입체 만들기</p></a></li>
+<li data-k="ai"><a href="https://asclepios-jw.github.io/hypotension-shortcut/"><img src="shots/hypotension-shortcut.webp" alt="" width="600" height="400" loading=lazy><h2>혈압 예측 AI의 커닝</h2><p>수술 중 저혈압 예측 모델이 앞날을 읽는지, 지금 혈압을 보고 맞히는지 가려내는 분석</p></a></li>
+<li data-k="see"><a href="https://asclepios-jw.github.io/eagle-descent/"><img src="shots/eagle-descent.webp" alt="" width="600" height="400" loading=lazy><h2>달까지 남은 높이</h2><p>아폴로 11호 달 착륙 교신을 한국어 자막과 고도에 맞춰 듣기</p></a></li>
+<li data-k="life"><a href="https://asclepios-jw.github.io/new-tablemates/"><img src="shots/new-tablemates.webp" alt="" width="600" height="400" loading=lazy><h2>매번 새 짝 자리표</h2><p>되도록 많은 사람이 서로 한 번씩 만나게 자리를 짜 주는</p></a></li>
+<li data-k="ai"><a href="https://asclepios-jw.github.io/shuffled-choices/"><img src="shots/shuffled-choices.webp" alt="" width="600" height="400" loading=lazy><h2>보기 순서만 바꿨는데</h2><p>국가시험 문제의 보기 순서만 바꿔도 로컬 언어 모델의 답이 얼마나 뒤집히는지 잰 평가</p></a></li>
+<li data-k="play"><a href="https://asclepios-jw.github.io/only-human-in-the-room/"><img src="shots/only-human-in-the-room.webp" alt="" width="600" height="400" loading=lazy><h2>나만 사람인 방</h2><p>AI 셋 사이에서 사람 역할을 맡은 답을 찾는 게임</p></a></li>
+<li data-k="brain"><a href="https://asclepios-jw.github.io/neurons-per-electrode/"><img src="shots/neurons-per-electrode.webp" alt="" width="600" height="400" loading=lazy><h2>전극 하나에 뉴런 몇 개</h2><p>전극을 줄이면 컴퓨터가 어떤 뉴런부터 놓치는지 본 실험</p></a></li>
+<li data-k="body"><a href="https://asclepios-jw.github.io/heartbeat-or-footstep/"><img src="shots/heartbeat-or-footstep.webp" alt="" width="600" height="400" loading=lazy><h2>심박인가, 발걸음인가</h2><p>손목시계의 심박이 발걸음 박자로 끌려가는 순간 찾기</p></a></li>
+<li data-k="see"><a href="https://asclepios-jw.github.io/muybridge-1887/"><img src="shots/muybridge-1887.webp" alt="" width="600" height="400" loading=lazy><h2>1887년의 움짤</h2><p>마이브리지의 1887년 연속 사진을 다시 움직이게 하기</p></a></li>
+<li data-k="life"><a href="https://asclepios-jw.github.io/last-row-readable/"><img src="shots/last-row-readable.webp" alt="" width="600" height="400" loading=lazy><h2>맨 뒷자리에서 보이나요</h2><p>발표 자료의 글자가 강의실 맨 뒷줄에서 읽히는지 셈하기</p></a></li>
+<li data-k="see"><a href="https://asclepios-jw.github.io/voice-vase/"><img src="shots/voice-vase.webp" alt="" width="600" height="400" loading=lazy><h2>목소리 꽃병</h2><p>말 한마디의 소리 무늬를 새긴 꽃병 만들기 (STL 저장)</p></a></li>
+<li data-k="play"><a href="https://asclepios-jw.github.io/ridge-quiz/"><img src="shots/ridge-quiz.webp" alt="" width="600" height="400" loading=lazy><h2>능선 맞히기</h2><p>선으로만 그린 산 능선을 보고 어느 산인지 맞히는 퀴즈</p></a></li>
+<li data-k="see"><a href="https://asclepios-jw.github.io/my-age-starlight/"><img src="shots/my-age-starlight.webp" alt="" width="600" height="400" loading=lazy><h2>내 나이 별빛</h2><p>태어난 해에 떠나 올해 지구에 닿은 별빛 찾기</p></a></li>
+<li data-k="life"><a href="https://asclepios-jw.github.io/where-to-meet/"><img src="shots/where-to-meet.webp" alt="" width="600" height="400" loading=lazy><h2>어디서 만날래</h2><p>친구들 출발역의 가운데 역 찾기</p></a></li>
+</ul></main>
+<footer><h2>코드만 있는 것</h2><ul>
+<li><a href="https://github.com/asclepios-jw/ninapro-db2-gesture">ninapro-db2-gesture</a><span>손목·팔 근전도로 손동작 50가지를 가르는 모델 (Ninapro DB2)</span></li>
+<li><a href="https://github.com/asclepios-jw/ecg-compression-c">ecg-compression-c</a><span>심전도 압축 다섯 가지를 C로 구현하고 박동 정보를 지키는 한계를 찾기</span></li>
+<li><a href="https://github.com/asclepios-jw/ecg-nearest-centroid">ecg-nearest-centroid</a><span>numpy만으로 만든 심전도 박동 분류와 시각화</span></li>
+<li><a href="https://github.com/asclepios-jw/emg_gesture_ai_classifier">emg_gesture_ai_classifier</a><span>근전도 손동작 판별 모델</span></li>
+<li><a href="https://github.com/asclepios-jw/emg_gesture_classifier">emg_gesture_classifier</a><span>근전도 손동작 판별 모델</span></li>
+<li><a href="https://github.com/asclepios-jw/ecg-arrhythmia-classifier">ecg-arrhythmia-classifier</a><span>심전도 부정맥 분류 (MIT-BIH)</span></li>
+<li><a href="https://github.com/asclepios-jw/ecg_study">ecg_study</a><span>심전도 자료로 분류 모델 공부하기</span></li>
+</ul><a href="https://github.com/asclepios-jw">깃허브에서 모두 보기</a> · <a href="LICENSES.txt">글꼴 이용 조건</a></footer>
+<script>
+{const L=document.querySelector('#list'),B=[...document.querySelectorAll('#tabs button')];const go=k=>{for(const b of B)b.setAttribute('aria-pressed',b.dataset.k===k);L.classList.toggle('cut',!!k);for(const l of L.children)l.hidden=!!k&&l.dataset.k!==k};for(const b of B)b.onclick=()=>{go(b.dataset.k);try{history.replaceState(null,'',b.dataset.k?'#'+b.dataset.k:location.pathname)}catch{}};const h=location.hash.slice(1);if(B.some(b=>b.dataset.k===h))go(h);window.__ready=1}
+</script>
+</body>
+</html>
